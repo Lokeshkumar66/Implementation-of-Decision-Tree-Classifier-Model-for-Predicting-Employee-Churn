@@ -17,11 +17,6 @@ To write a program to implement the Decision Tree Classifier Model for Predictin
 ```
 /*
 Program to implement the Decision Tree Classifier Model for Predicting Employee Churn.
-Developed by: 
-RegisterNumber:  
-*/
-/*
-Program to implement the Decision Tree Classifier Model for Predicting Employee Churn.
 Developed by: LOKESH KUMAR.L
 RegisterNumber: 212225040209
 */
