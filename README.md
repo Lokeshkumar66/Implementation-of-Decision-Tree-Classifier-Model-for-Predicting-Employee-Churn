@@ -22,8 +22,8 @@ RegisterNumber:
 */
 /*
 Program to implement the Decision Tree Classifier Model for Predicting Employee Churn.
-Developed by: MOHAMED ARSATH.J
-RegisterNumber:  25000358
+Developed by: LOKESH KUMAR.L
+RegisterNumber: 212225040209
 */
 
 import pandas as pd
